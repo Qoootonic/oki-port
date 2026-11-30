@@ -7,9 +7,9 @@
   "apps": [
     {
       "id": "file-server",
-      "name": "家族のファイル",
-      "desc": "家族で使うファイル置き場",
-      "url": "http://my-pc:8790/",
+      "name": "ファイルサーバー",
+      "desc": "家族で使うGoogleドライブ風のファイル置き場",
+      "url": "http://100.123.246.120:8790/",
       "icon": "icons/file-server.svg"
     },
     {
