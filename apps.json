@@ -6,6 +6,13 @@
   "hidden": [],
   "apps": [
     {
+      "id": "file-server",
+      "name": "家族のファイル",
+      "desc": "家族で使うファイル置き場",
+      "url": "http://my-pc:8790/",
+      "icon": "icons/file-server.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
