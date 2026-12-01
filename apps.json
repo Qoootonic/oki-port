@@ -29,7 +29,7 @@
     {
       "id": "laptimer",
       "name": "Laptimer",
-      "desc": "カメラで車の通過を検知してラップを計測",
+      "desc": "カメラで車の通過を検知してラップを計測、タイムを音声で読み上げ",
       "url": "https://kimu22734121-byte.github.io/Laptimer/",
       "icon": "icons/laptimer.svg"
     },
