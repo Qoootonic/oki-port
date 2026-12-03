@@ -13,6 +13,13 @@
       "icon": "icons/file-server.svg"
     },
     {
+      "id": "kabu-auto",
+      "name": "株の自動売買",
+      "desc": "保有・注文・設定・緊急停止（自宅PCで動く画面。Tailscaleで開く）",
+      "url": "http://100.123.246.120:8765/",
+      "icon": "icons/kabu-auto.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
