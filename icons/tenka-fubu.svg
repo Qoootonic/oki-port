@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a1a14"/><stop offset="1" stop-color="#12100c"/>
+    </linearGradient>
+    <radialGradient id="hl" cx=".3" cy=".2" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#bg)"/>
+  <rect width="120" height="120" rx="27" fill="url(#hl)"/>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="60" cy="52" r="30" fill="#b3341f"/>
+  <!-- 天守 -->
+  <g fill="#f3e6c4" stroke="#1e1812" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M38 88 L42 66 H78 L82 88 Z"/>
+    <path d="M44 66 L47 52 H73 L76 66 Z"/>
+    <path d="M50 52 L53 40 H67 L70 52 Z"/>
+  </g>
+  <g fill="#2a2a32" stroke="#1e1812" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M32 68 L60 56 L88 68 Z" transform="translate(0,4)"/>
+    <path d="M40 54 L60 44 L80 54 Z" transform="translate(0,-2)"/>
+    <path d="M46 40 L60 28 L74 40 Z" transform="translate(0,-2)"/>
+  </g>
+  <path d="M26 94 H94" stroke="#c9a24a" stroke-width="3" stroke-linecap="round"/>
+</svg>

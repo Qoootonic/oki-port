@@ -60,6 +60,13 @@
       "desc": "ロボット部隊を指揮するヘックス戦略ゲーム",
       "url": "https://kimu22734121-byte.github.io/Galaxy-War/",
       "icon": "icons/galaxy-war.svg"
+    },
+    {
+      "id": "tenka-fubu",
+      "name": "天下布武伝",
+      "desc": "ブラウザで遊べる戦国シミュレーション（日本地図で国を選ぶ）",
+      "url": "https://kimu22734121-byte.github.io/tenka-fubu/",
+      "icon": "icons/tenka-fubu.svg"
     }
   ]
 }
