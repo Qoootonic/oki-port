@@ -20,6 +20,13 @@
       "icon": "icons/kabu-auto.svg"
     },
     {
+      "id": "image-gen-2d",
+      "name": "画像生成AI",
+      "desc": "文章から絵を作る（写真風・イラスト風。自宅PCで動く画面。Tailscaleで開く）",
+      "url": "https://my-pc.tail9c6e4e.ts.net:10000/",
+      "icon": "icons/image-gen-2d.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",

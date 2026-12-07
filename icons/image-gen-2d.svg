@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b1d6e"/><stop offset="1" stop-color="#b0457a"/>
+    </linearGradient>
+    <radialGradient id="hl" cx=".3" cy=".2" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#bg)"/>
+  <rect width="120" height="120" rx="27" fill="url(#hl)"/>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <g fill="none" stroke="#ffd36b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <!-- 絵の額縁 -->
+    <rect x="24" y="32" width="72" height="56" rx="7"/>
+    <!-- 山と太陽 -->
+    <path d="M30 80l17-19 12 12 9-9 22 16"/>
+    <circle cx="78" cy="50" r="5"/>
+  </g>
+  <!-- きらめき（AIが描く、の印） -->
+  <g fill="#ffd36b" filter="url(#glow)">
+    <path d="M96 20l2.6 6.4 6.4 2.6-6.4 2.6-2.6 6.4-2.6-6.4-6.4-2.6 6.4-2.6z"/>
+  </g>
+</svg>
