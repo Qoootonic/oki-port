@@ -27,6 +27,13 @@
       "icon": "icons/image-gen-2d.svg"
     },
     {
+      "id": "image-gen-video",
+      "name": "動画生成AI",
+      "desc": "文章・画像・動画から短い動画を作る（自宅PCで動く画面。Tailscaleで開く）",
+      "url": "https://my-pc.tail9c6e4e.ts.net:10200/",
+      "icon": "icons/image-gen-video.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
