@@ -34,6 +34,13 @@
       "icon": "icons/image-gen-video.svg"
     },
     {
+      "id": "my-ai",
+      "name": "AIチャット",
+      "desc": "自宅PCのAIと文字や声で話す（自宅PCで動く画面。Tailscaleで開く）",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8450/",
+      "icon": "icons/my-ai.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
