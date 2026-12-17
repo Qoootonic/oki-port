@@ -88,6 +88,13 @@
       "desc": "ブラウザで遊べる戦国シミュレーション（日本地図で国を選ぶ）",
       "url": "https://kimu22734121-byte.github.io/tenka-fubu/",
       "icon": "icons/tenka-fubu.svg"
+    },
+    {
+      "id": "shogi-3d",
+      "name": "将棋 3D",
+      "desc": "木の盤と駒で遊ぶ3D将棋（CPUと対局・詰将棋）",
+      "url": "https://kimu22734121-byte.github.io/shogi-3d/",
+      "icon": "icons/shogi-3d.svg"
     }
   ]
 }
