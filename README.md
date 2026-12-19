@@ -35,7 +35,8 @@ Source: `Deploy from a branch` / Branch: `main` / `/ (root)` を選んで保存�
 ## 仕様メモ
 - 行（アイコン・名前）のタップは同じタブで開く → ブラウザの戻るで oki-port に戻れます
 - ★ お気に入りは一番上に固定、再タップで元の位置へ（`localStorage` に保存）
-- 共有ボタンは Web Share API、非対応のブラウザではURLをコピー
+- 共有ボタンを押すと共有シートが開き、**QRコードの表示**、**URLを送る**（Web Share API、非対応のブラウザではURLをコピー）、**QR画像を送る**（アプリ名入りのPNG。ファイル共有に対応していない環境では画像として保存）、**URLをコピー**ができます
+- QRコードは端末内で作ります（`js/share.js`）。生成ライブラリ `js/qrcode.js` は [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4（MIT License, © Kazuhiko Arase）をそのまま同梱しています
 - ビルド不要の静的サイト（HTML / CSS / JS のみ）
 
 公開URL: https://kimu22734121-byte.github.io/oki-port/

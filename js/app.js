@@ -135,15 +135,6 @@
     let ok = false; try { ok = document.execCommand('copy'); } catch { /* ignore */ }
     ta.remove(); return ok;
   }
-  async function share(a) {
-    const url = new URL(a.url, location.href).href;
-    if (navigator.share) {
-      try { await navigator.share({ title: a.name, text: a.desc || a.name, url }); } catch { /* キャンセル */ }
-      return;
-    }
-    toast((await copyText(url)) ? 'URLをコピーしました' : 'コピーできませんでした');
-  }
-
   listEl.addEventListener('click', e => {
     const b = e.target.closest('button[data-act]');
     if (!b) return;
@@ -154,7 +145,7 @@
       favs.has(id) ? favs.delete(id) : favs.add(id); write(K_FAV, [...favs]); render();
       const nb = listEl.querySelector(`.row[data-id="${CSS.escape(id)}"] .star`); if (nb) nb.focus({ preventScroll: true });
     } else if (act === 'share') {
-      const a = build().find(x => x.id === id); if (a) share(a);
+      const a = build().find(x => x.id === id); if (a) window.OkiShare.open(a, { toast, copyText });
     } else if (act === 'hide') {
       localHidden.add(id); write(K_HIDE, [...localHidden]); render(); toast('隠しました');
     } else if (act === 'unhide') {
