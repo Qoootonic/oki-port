@@ -62,6 +62,13 @@
       "icon": "icons/midi-studio-changer-v2.svg"
     },
     {
+      "id": "vocal-studio-changer",
+      "name": "ボーカルスタジオチェンジャー",
+      "desc": "曲のボーカルを合成音声の歌に置き換える（自宅PC・Tailscaleが必要）",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8470/",
+      "icon": "icons/vocal-studio-changer.svg"
+    },
+    {
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
