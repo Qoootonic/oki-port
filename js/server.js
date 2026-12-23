@@ -179,7 +179,7 @@ window.OkiServer = (() => {
     init(cb) { onChange = cb; if (base) refresh(); },
     refresh, plan: () => plan(0),
     base: () => base, setBase, parse, view, startAndWait, waitReady, stop, diagnose,
-    isReachable: () => reachable
+    isReachable: () => reachable, isTried: () => tried
   };
 })();
 
