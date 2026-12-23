@@ -12,7 +12,7 @@
   const toolsEl = document.getElementById('tools');
   const editBtn = document.getElementById('edit');
 
-  let cfg = { github: '', ignore: [], hidden: [], apps: [] };
+  let cfg = { github: '', manager: '', ignore: [], hidden: [], apps: [] };
   let repos = [];            // GitHubから取得したリポジトリ
   let favs = new Set(read(K_FAV, []));
   let localHidden = new Set(read(K_HIDE, []));
@@ -54,6 +54,7 @@
   /* ---------- 描画 ---------- */
   const ICON_STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>';
   const ICON_SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M7.5 8L12 3.5 16.5 8"/><path d="M5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7"/></svg>';
+  const ICON_POWER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8"/><path d="M7 6.8a7.5 7.5 0 1 0 10 0"/></svg>';
   const ICON_HIDE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6.5 9-6.5S21 12 21 12s-3.5 6.5-9 6.5S3 12 3 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 4l16 16"/></svg>';
   const ICON_SHOW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6.5 9-6.5S21 12 21 12s-3.5 6.5-9 6.5S3 12 3 12z"/><circle cx="12" cy="12" r="2.8"/></svg>';
 
@@ -83,8 +84,15 @@
     const txt = el('div', 'txt');
     const name = el('div', 'name'); name.textContent = a.name;
     if (soon) { const b = el('span', 'badge'); b.textContent = '準備中'; name.append(b); }
+    const sv = a.server ? window.OkiServer.get(a.server) : null;      // 自宅PCのアプリの状態（つながらない時は出さない）
     const desc = el('div', 'desc'); desc.textContent = a.desc || '';
-    txt.append(name, desc);
+    txt.append(name);
+    if (sv) {
+      const slow = sv.state === 'running' && !sv.healthy;
+      const s = el('div', 'st ' + (slow ? 'starting' : sv.state)); s.textContent = slow ? '応答なし' : sv.state_label;
+      txt.append(s);
+    }
+    txt.append(desc);
     main.append(img, txt);
 
     const btns = el('div', 'btns');
@@ -97,6 +105,7 @@
     } else if (editing) {
       btns.append(btn('hide', 'hide', ICON_HIDE + '<span>隠す</span>', a.name + 'を隠す'));
     } else {
+      if (sv && sv.state === 'stopped' && sv.can_control) btns.append(btn('power', 'start', ICON_POWER + '<span>起動</span>', a.name + 'を起動する'));
       const star = btn('star', 'star', ICON_STAR, a.name + 'をお気に入り' + (fav ? 'から外す' : 'に追加'));
       star.setAttribute('aria-pressed', fav ? 'true' : 'false');
       btns.append(star);
@@ -144,6 +153,11 @@
     if (act === 'star') {
       favs.has(id) ? favs.delete(id) : favs.add(id); write(K_FAV, [...favs]); render();
       const nb = listEl.querySelector(`.row[data-id="${CSS.escape(id)}"] .star`); if (nb) nb.focus({ preventScroll: true });
+    } else if (act === 'start') {
+      const a = build().find(x => x.id === id); if (!a || b.disabled) return;
+      b.disabled = true; toast(a.name + 'を起動しています…');
+      window.OkiServer.start(a.server).then(() => toast(a.name + 'が使えるようになりました'),
+        err => { toast(err.name === 'AbortError' || err instanceof TypeError ? '自宅のパソコンにつながりません' : err.message); render(); });
     } else if (act === 'share') {
       const a = build().find(x => x.id === id); if (a) window.OkiShare.open(a, { toast, copyText });
     } else if (act === 'hide') {
@@ -172,13 +186,14 @@
       const res = await fetch('apps.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
       const j = await res.json();
-      cfg = { github: j.github || '', ignore: j.ignore || [], hidden: j.hidden || [], apps: j.apps || [] };
+      cfg = { github: j.github || '', manager: j.manager || '', ignore: j.ignore || [], hidden: j.hidden || [], apps: j.apps || [] };
     } catch {
       msgEl.hidden = false; msgEl.textContent = 'アプリ一覧を読み込めませんでした。'; return;
     }
     const cache = read(K_REPOS, null);
     if (cache && Array.isArray(cache.data)) repos = cache.data;
     render();                                   // まず手動分＋前回の取得分を即表示
+    window.OkiServer.init(cfg.manager, render);
     if (!cfg.github) return;
     if (cache && Date.now() - cache.t < TTL) return;
     try {                                       // 失敗しても前回分で動き続ける
