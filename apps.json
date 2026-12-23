@@ -89,6 +89,7 @@
       "name": "rock-on",
       "desc": "録音して、文字起こし・議事録にまとめる",
       "url": "https://kimu22734121-byte.github.io/rock-on/",
+      "server": "rock-on",
       "icon": "icons/rock-on.svg"
     },
     {
