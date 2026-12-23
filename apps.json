@@ -54,6 +54,14 @@
       "icon": "icons/image-gen-video.svg"
     },
     {
+      "id": "music-gen",
+      "server": "music-gen",
+      "name": "音楽生成AI",
+      "desc": "言葉・歌詞・絵・動画・曲から新しい曲を作る（自宅PCで動く画面。Tailscaleで開く）",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8480/",
+      "icon": "icons/music-gen.svg"
+    },
+    {
       "id": "my-ai",
       "server": "my-ai",
       "name": "AIチャット",
