@@ -137,7 +137,21 @@
     return line;
   }
 
+  // 一番上の「サーバー管理」。アドレスは「設定」で入れたものを使う（このリポジトリには書かない）
+  const mgrEl = document.getElementById('manager');
+  function renderManager() {
+    const S = window.OkiServer, base = S.base();
+    const [tone, text] = !base ? ['unknown', 'アドレスが未設定です（押すと設定が開きます）']
+      : !S.isTried() ? ['unknown', '確認中…']
+      : S.isReachable() ? ['running', '起動・停止と、グラボの順番待ち']
+      : ['unknown', 'つながりません（Tailscaleがオンか確認）'];
+    mgrEl.href = base ? base + '/' : '#';
+    document.getElementById('mgr-lamp').className = 'lamp ' + tone;
+    document.getElementById('mgr-text').textContent = text;
+  }
+
   function render() {
+    renderManager();
     const { out, hidden } = ordered();
     listEl.textContent = '';
     out.forEach((a, i) => {
@@ -212,6 +226,11 @@
   });
   editBtn.addEventListener('click', () => { editing = !editing; render(); });
   document.getElementById('settings').addEventListener('click', () => window.OkiPanel.openSettings({ toast }));
+
+  mgrEl.addEventListener('click', e => {
+    if (window.OkiServer.base()) return;
+    e.preventDefault(); window.OkiPanel.openSettings({ toast });
+  });
 
   const resync = () => { favs = new Set(read(K_FAV, [])); localHidden = new Set(read(K_HIDE, [])); render(); };
   window.addEventListener('pageshow', e => { if (e.persisted) { resync(); window.OkiServer.refresh(); } });
