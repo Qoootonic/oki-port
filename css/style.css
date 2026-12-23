@@ -175,3 +175,11 @@ body.sheet-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .spin { animation-duration: 3s; } }
 .tools { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
 .tools[hidden] { display: none; }
+
+/* 同じサーバーを使うアプリ：左に線でつなぐ */
+.row.grp { border-left: 4px solid rgba(124,214,255,.85); border-radius: 0; }
+.row.grp:not(.grp-first) { margin-top: -10px; }
+.row.grp-first { border-top-left-radius: 20px; border-top-right-radius: 20px; }
+.row.grp-last { border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+.row.grp:not(.grp-first) { border-top-color: transparent; }
+.svgroup { padding: 1px 9px; border: 1px dashed rgba(124,214,255,.8); border-radius: 99px; color: #bfeaff; font-size: 12px; }

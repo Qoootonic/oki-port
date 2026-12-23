@@ -47,7 +47,9 @@
   function ordered() {
     const all = build();
     const shown = all.filter(a => !isHidden(a.id));
-    const out = [...shown.filter(a => favs.has(a.id)), ...shown.filter(a => !favs.has(a.id))];
+    // 同じサーバーを使うアプリは、最初の1つの場所にまとめて並べる
+    const together = list => list.flatMap((a, i) => !a.server ? [a] : list.findIndex(x => x.server === a.server) === i ? list.filter(x => x.server === a.server) : []);
+    const out = [...together(shown.filter(a => favs.has(a.id))), ...together(shown.filter(a => !favs.has(a.id)))];
     return { out, hidden: all.filter(a => isHidden(a.id)) };
   }
 
@@ -138,7 +140,19 @@
   function render() {
     const { out, hidden } = ordered();
     listEl.textContent = '';
-    for (const a of out) listEl.append(row(a));
+    out.forEach((a, i) => {
+      const li = row(a);
+      const same = x => x && x.server && x.server === a.server;
+      if (a.server && (same(out[i - 1]) || same(out[i + 1]))) {      // 同じサーバーの仲間：つながった見た目にする
+        li.classList.add('grp');
+        if (!same(out[i - 1])) li.classList.add('grp-first');
+        if (!same(out[i + 1])) li.classList.add('grp-last');
+        const n = out.filter(x => x.server === a.server).length;
+        const c = el('span', 'svgroup'); c.textContent = `同じサーバー（${n}つ）`;
+        const line = li.querySelector('.svtext'); if (line) line.after(c);
+      }
+      listEl.append(li);
+    });
     if (editing && hidden.length) {
       const h = el('li', 'sec'); h.textContent = '隠しているアプリ（「戻す」で一覧に復活）'; listEl.append(h);
       for (const a of hidden) listEl.append(row(a, { hiddenRow: true }));
