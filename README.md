@@ -14,12 +14,12 @@ GitHub Pages を公開した自分のリポジトリは、**何もしなくて�
 
 ```json
 { "id": "my-app", "name": "my-app", "desc": "一言説明",
-  "url": "https://kimu22734121-byte.github.io/my-app/", "icon": "icons/my-app.svg" }
+  "url": "https://qoootonic.github.io/my-app/", "icon": "icons/my-app.svg" }
 ```
 `"comingSoon": true` を付けると「準備中」表示でタップしても開きません。
 
 ## 自宅PCのサーバーの状態ランプ・起動・停止
-自宅PCで動く自作アプリ（サーバーが要るアプリ）には、名前の下の段に **サーバーのマーク・ランプ・状態の文字・起動／停止ボタン** が出ます。状態は自宅PCの管理プログラム（[server-manager](https://github.com/kimu22734121-byte/server-manager)）のAPIで調べます。
+自宅PCで動く自作アプリ（サーバーが要るアプリ）には、名前の下の段に **サーバーのマーク・ランプ・状態の文字・起動／停止ボタン** が出ます。状態は自宅PCの管理プログラム（[server-manager](https://github.com/Qoootonic/server-manager)）のAPIで調べます。
 
 | ランプ | 文字 | 意味 |
 |---|---|---|
@@ -42,7 +42,7 @@ GitHub Pages を公開した自分のリポジトリは、**何もしなくて�
 一覧の下の **「設定」** を開き、管理プログラムのアドレス（`https://パソコン名.ts.net:8490` の形）を入れて「保存してつなぐ」。**この端末のブラウザ（localStorage）にだけ保存され、リポジトリには書きません**（このページは公開されているため）。パソコンとスマホで、それぞれ入れてください。
 
 - 「接続テスト」で、どこで止まっているか分かります（届かない／届いているがブラウザの許可がない／つながった）
-- ブラウザの許可（CORS）：管理プログラムの `config.json` の `allowed_origins` に、このページの出どころ（`https://kimu22734121-byte.github.io`）が入っている必要があります。入っていなければ追加して「再起動する.bat」
+- ブラウザの許可（CORS）：管理プログラムの `config.json` の `allowed_origins` に、このページの出どころ（`https://qoootonic.github.io`）が入っている必要があります。入っていなければ追加して「再起動する.bat」
 - 外から開く時は Tailscale をオンにしてください
 
 ### 設定のしかた（apps.json）
@@ -61,7 +61,7 @@ GitHub Pages を公開した自分のリポジトリは、**何もしなくて�
 ## 公開（GitHub Pages）
 リポジトリの **Settings → Pages → Build and deployment** で
 Source: `Deploy from a branch` / Branch: `main` / `/ (root)` を選んで保存。
-公開URL: https://kimu22734121-byte.github.io/oki-port/
+公開URL: https://qoootonic.github.io/oki-port/
 
 ## ホーム画面に追加
 - iPhone（Safari）: 共有ボタン → 「ホーム画面に追加」
@@ -74,4 +74,4 @@ Source: `Deploy from a branch` / Branch: `main` / `/ (root)` を選んで保存�
 - QRコードは端末内で作ります（`js/share.js`）。生成ライブラリ `js/qrcode.js` は [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4（MIT License, © Kazuhiko Arase）をそのまま同梱しています
 - ビルド不要の静的サイト（HTML / CSS / JS のみ）
 
-公開URL: https://kimu22734121-byte.github.io/oki-port/
+公開URL: https://qoootonic.github.io/oki-port/
