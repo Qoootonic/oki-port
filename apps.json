@@ -1,5 +1,5 @@
 {
-  "github": "kimu22734121-byte",
+  "github": "Qoootonic",
   "ignore": [
     "oki-port"
   ],
@@ -89,14 +89,14 @@
       "id": "oki-tube",
       "name": "oki-tube",
       "desc": "YouTubeプレイリストを連続再生",
-      "url": "https://kimu22734121-byte.github.io/oki-tube/",
+      "url": "https://qoootonic.github.io/oki-tube/",
       "icon": "icons/oki-tube.svg"
     },
     {
       "id": "rock-on",
       "name": "rock-on",
       "desc": "録音して、文字起こし・議事録にまとめる",
-      "url": "https://kimu22734121-byte.github.io/rock-on/",
+      "url": "https://qoootonic.github.io/rock-on/",
       "server": "rock-on",
       "icon": "icons/rock-on.svg"
     },
@@ -104,35 +104,35 @@
       "id": "laptimer",
       "name": "Laptimer",
       "desc": "カメラで車の通過を検知してラップを計測、タイムを音声で読み上げ",
-      "url": "https://kimu22734121-byte.github.io/Laptimer/",
+      "url": "https://qoootonic.github.io/Laptimer/",
       "icon": "icons/laptimer.svg"
     },
     {
       "id": "alpha-max",
       "name": "alpha-max",
       "desc": "宇宙を舞台にしたターン制RPG",
-      "url": "https://kimu22734121-byte.github.io/alpha-max/",
+      "url": "https://qoootonic.github.io/alpha-max/",
       "icon": "icons/alpha-max.svg"
     },
     {
       "id": "galaxy-war",
       "name": "Galaxy-War",
       "desc": "ロボット部隊を指揮するヘックス戦略ゲーム",
-      "url": "https://kimu22734121-byte.github.io/Galaxy-War/",
+      "url": "https://qoootonic.github.io/Galaxy-War/",
       "icon": "icons/galaxy-war.svg"
     },
     {
       "id": "tenka-fubu",
       "name": "天下布武伝",
       "desc": "ブラウザで遊べる戦国シミュレーション（日本地図で国を選ぶ）",
-      "url": "https://kimu22734121-byte.github.io/tenka-fubu/",
+      "url": "https://qoootonic.github.io/tenka-fubu/",
       "icon": "icons/tenka-fubu.svg"
     },
     {
       "id": "shogi-3d",
       "name": "将棋 3D",
       "desc": "木の盤と駒で遊ぶ3D将棋（CPUと対局・詰将棋）",
-      "url": "https://kimu22734121-byte.github.io/shogi-3d/",
+      "url": "https://qoootonic.github.io/shogi-3d/",
       "icon": "icons/shogi-3d.svg"
     }
   ]
