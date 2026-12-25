@@ -169,6 +169,14 @@
       "desc": "11対11で遊ぶ3Dサッカーゲーム（大会・マイ選手・監督・2人対戦）",
       "url": "https://eleven-odyssey.qoootonic.workers.dev/",
       "icon": "icons/eleven-odyssey.svg"
+    },
+    {
+      "id": "five-odyssey",
+      "name": "ファイブ・オデッセイ",
+      "desc": "5対5で遊ぶ3Dバスケットボールゲーム（大会・リーグ戦・練習・2人対戦）",
+      "url": "https://five-odyssey.qoootonic.workers.dev/",
+      "icon": "icons/five-odyssey.svg",
+      "comingSoon": true
     }
   ]
 }
