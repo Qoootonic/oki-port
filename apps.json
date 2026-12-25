@@ -141,6 +141,20 @@
       "desc": "バーで遊ぶ3Dリバーシ（CPU・ネット対戦）",
       "url": "https://reversi-3d.qoootonic.workers.dev/",
       "icon": "icons/reversi-3d.svg"
+    },
+    {
+      "id": "igo-3d",
+      "name": "囲碁 3D",
+      "desc": "木の碁盤で遊ぶ3D囲碁・五目並べ（CPUと対局）",
+      "url": "https://qoootonic.github.io/igo-3d/",
+      "icon": "icons/igo-3d.svg"
+    },
+    {
+      "id": "mahjong-3d",
+      "name": "麻雀 3D",
+      "desc": "4人打ちの3Dリーチ麻雀（CPU3人と対局）",
+      "url": "https://qoootonic.github.io/mahjong-3d/",
+      "icon": "icons/mahjong-3d.svg"
     }
   ]
 }

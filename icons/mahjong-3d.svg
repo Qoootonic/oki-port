@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e241c"/><stop offset="1" stop-color="#110e0b"/>
+    </linearGradient>
+    <radialGradient id="hl" cx=".3" cy=".2" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#e9dfc8"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f8a55"/><stop offset="1" stop-color="#14502e"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#bg)"/>
+  <rect width="120" height="120" rx="27" fill="url(#hl)"/>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <!-- 牌（緑の背・象牙の側面・表） -->
+  <rect x="35" y="22" width="60" height="82" rx="8" fill="#000" fill-opacity=".35"/>
+  <rect x="32" y="17" width="60" height="82" rx="8" fill="url(#back)"/>
+  <rect x="29.5" y="18" width="60" height="82" rx="8" fill="#cfc3a6"/>
+  <rect x="26" y="19" width="60" height="82" rx="8" fill="url(#face)" stroke="#b9ab8a" stroke-width="1"/>
+  <!-- 中 -->
+  <g fill="none" stroke="#c4261d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 45 H73 V67 H39 Z"/><path d="M56 32 V88"/>
+  </g>
+</svg>
