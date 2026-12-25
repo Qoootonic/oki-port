@@ -175,8 +175,7 @@
       "name": "ファイブ・オデッセイ",
       "desc": "5対5で遊ぶ3Dバスケットボールゲーム（大会・リーグ戦・練習・2人対戦）",
       "url": "https://five-odyssey.qoootonic.workers.dev/",
-      "icon": "icons/five-odyssey.svg",
-      "comingSoon": true
+      "icon": "icons/five-odyssey.svg"
     }
   ]
 }
