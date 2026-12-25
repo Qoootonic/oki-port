@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3a92"/><stop offset="1" stop-color="#0a1740"/>
+    </linearGradient>
+    <radialGradient id="hl" cx=".3" cy=".2" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect width="120" height="120" rx="27"/></clipPath>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#bg)"/>
+  <!-- 床 -->
+  <path d="M0 94 L120 74 V120 H0Z" fill="#d9954a" clip-path="url(#c)"/>
+  <rect width="120" height="120" rx="27" fill="url(#hl)"/>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+  <!-- 5 -->
+  <path d="M46 20h45l-2.500 15H60l-1.500 9c18-3 29 5 26.500 20-2.500 15-15 22-29 22-9 0-17-3-21-8l9-12c3 3 7 5 12 5 6 0 10-3 11-8 1-6-3-8-9-8-4 0-8 1-11 3l-9-4z" fill="#ffce2e"/>
+  <!-- ボール -->
+  <circle cx="85.5" cy="93" r="15.5" fill="#000" fill-opacity=".3"/>
+  <circle cx="84" cy="90" r="15.5" fill="#ee7a26"/>
+  <path d="M84 74.500v31M68.500 90h31M73 79c6 6 6 16 0 22M95 79c-6 6-6 16 0 22" fill="none" stroke="#3a1a08" stroke-width="1.8"/>
+</svg>
