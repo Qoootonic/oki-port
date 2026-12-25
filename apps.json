@@ -162,6 +162,14 @@
       "desc": "全50面の弾幕シューティング（ショップ・機体の付け替え・ボス50体）",
       "url": "https://qoootonic.github.io/stella-tempest/",
       "icon": "icons/stella-tempest.svg"
+    },
+    {
+      "id": "eleven-odyssey",
+      "name": "イレブン・オデッセイ",
+      "desc": "11対11で遊ぶ3Dサッカーゲーム（試合・PK戦・操作練習）",
+      "url": "https://eleven-odyssey.qoootonic.workers.dev/",
+      "icon": "icons/eleven-odyssey.svg",
+      "comingSoon": true
     }
   ]
 }
