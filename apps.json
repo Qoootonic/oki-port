@@ -155,6 +155,13 @@
       "desc": "4人打ちの3Dリーチ麻雀（CPU3人と対局）",
       "url": "https://qoootonic.github.io/mahjong-3d/",
       "icon": "icons/mahjong-3d.svg"
+    },
+    {
+      "id": "stella-tempest",
+      "name": "ステラテンペスト",
+      "desc": "全50面の弾幕シューティング（ショップ・機体の付け替え・ボス50体）",
+      "url": "https://qoootonic.github.io/stella-tempest/",
+      "icon": "icons/stella-tempest.svg"
     }
   ]
 }
