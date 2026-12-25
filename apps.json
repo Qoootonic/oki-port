@@ -134,6 +134,13 @@
       "desc": "木の盤と駒で遊ぶ3D将棋（CPUと対局・詰将棋）",
       "url": "https://qoootonic.github.io/shogi-3d/",
       "icon": "icons/shogi-3d.svg"
+    },
+    {
+      "id": "reversi-3d",
+      "name": "リバーシ 3D",
+      "desc": "バーで遊ぶ3Dリバーシ（CPU・ネット対戦）",
+      "url": "https://reversi-3d.qoootonic.workers.dev/",
+      "icon": "icons/reversi-3d.svg"
     }
   ]
 }

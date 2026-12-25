@@ -16,6 +16,7 @@ GitHub Pages を公開した自分のリポジトリは、**何もしなくて�
 { "id": "my-app", "name": "my-app", "desc": "一言説明",
   "url": "https://qoootonic.github.io/my-app/", "icon": "icons/my-app.svg" }
 ```
+GitHub Pages 以外（Cloudflare など）で公開しているアプリは自動では出ないので、同じ形で `url` に公開先を書きます（例：リバーシ 3D）。
 `"comingSoon": true` を付けると「準備中」表示でタップしても開きません。
 
 ## 自宅PCのサーバーの状態ランプ・起動・停止
