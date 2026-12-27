@@ -54,6 +54,14 @@
       "icon": "icons/image-gen-3d.svg"
     },
     {
+      "id": "motion-gen",
+      "server": "motion-gen",
+      "name": "キャラを動かすAI",
+      "desc": "骨の入った3Dキャラを、言葉で動かす",
+      "url": "https://my-pc.tail9c6e4e.ts.net:8520/",
+      "icon": "icons/motion-gen.svg"
+    },
+    {
       "id": "image-gen-video",
       "server": "image-gen-video",
       "name": "動画生成AI",
