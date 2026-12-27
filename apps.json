@@ -57,7 +57,7 @@
       "id": "motion-gen",
       "server": "motion-gen",
       "name": "キャラを動かすAI",
-      "desc": "骨の入った3Dキャラを、言葉で動かす",
+      "desc": "骨の入った3Dキャラを、言葉で動かす（自宅PCで動く画面。Tailscaleで開く）",
       "url": "https://my-pc.tail9c6e4e.ts.net:8520/",
       "icon": "icons/motion-gen.svg"
     },
